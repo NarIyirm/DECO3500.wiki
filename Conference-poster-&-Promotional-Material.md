@@ -1,1 +1,0 @@
-[Conference poster & Promotional Material](ass)
