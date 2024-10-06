@@ -20,17 +20,17 @@
 
 # 03 Problem & Opportunity space
 
-[Problem & Opportunity space](Problem & Opportunity space)
+[Problem & Opportunity space](POS)
 
 # 04 Design Process
 
-[Design Process](Design Process)
+[Design Process](DP)
 
 # week 6 - Domain research
 
-[Domain research](Domain research)
+[Domain research](DR)
 
-[Research papers](Research papers)
+[Research papers](RP)
 
 [Interview](Interview)
 
@@ -42,17 +42,17 @@
 
 [Refinement](Refinement)
 
-[Draft Prototype](Draft Prototype)
+[Draft Prototype](DP2)
 
 # Week 10 -Stand-up & High-Fidelity Prototype
 
-[Feedback from teaching team](Feedback from teaching team)
+[Feedback from teaching team](FRTT1)
 
 [Refinement](Refinement)
 
-[Updated Requirements](Updated Requirements)
+[Updated Requirements](UR)
 
-[High-Fidelity Prototype](High-Fidelity Prototype)
+[High-Fidelity Prototype](HFP)
 
 # Week 11 Evaluation & Final Prototype
 
@@ -60,20 +60,20 @@
 
 [Refinement](Refinement)
 
-[Updated Requirements](Updated Requirements)
+[Updated Requirements](UR2)
 
-[Final Prototype](Final Prototype)
+[Final Prototype](FP)
 
 # Week 12 Trade Show & Limitation & Future Solution
 
 [Trade Show](Trade Show)
 
-[Limitation & Future Solution](Limitation & Future Solution)
+[Limitation & Future Solution](LFS)
 
 # Weekly Work Plan & Contribution
 
-[Weekly Work Plan & Contribution](Weekly Work Plan & Contribution)
+[Weekly Work Plan & Contribution](WWPC)
 
 # Ethical Considerations
 
-[Ethical Considerations](Ethical Considerations)
+[Ethical Considerations](EC)
