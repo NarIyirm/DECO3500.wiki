@@ -10,13 +10,13 @@
 
 [Prototype & Instruction](pi)
 
-[Interactive Prototype](Interactive Prototype)
+[Interactive Prototype](IP)
 
-[Functional Prototype](Functional Prototype)
+[Functional Prototype](FP)
 
 [Instruction](Instruction)
 
-[About our Prototype](About our Prototype)
+[About our Prototype](AoP)
 
 # 03 Problem & Opportunity space
 
