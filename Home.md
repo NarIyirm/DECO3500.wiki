@@ -8,7 +8,7 @@
 
 # 02 Prototype & Instruction
 
-[Prototype & Instruction](Prototype & Instruction)
+[Prototype & Instruction](pi)
 
 [Interactive Prototype](Interactive Prototype)
 
