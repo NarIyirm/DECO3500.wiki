@@ -1,0 +1,1 @@
+Make sure the design concept matches the mobile concept, for example, why you need to use an app instead of a web page.
