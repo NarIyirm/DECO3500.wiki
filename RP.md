@@ -1,0 +1,5 @@
+Samad, S., Nilashi, M., & Ibrahim, O. (2019). The impact of social networking sites on students’ social wellbeing and academic performance. Education and Information Technologies, 24(3), 2081–2094. https://doi.org/10.1007/s10639-019-09867-6
+
+Tafesse, W. (2022). Social networking sites use and college students’ academic performance: testing for an inverted U-shaped relationship using automated mobile app usage data. International Journal of Educational Technology in Higher Education, 19(1). https://doi.org/10.1186/s41239-022-00322-0
+
+Wang, X., Zhang, R., Wang, X., Xu, D., & Tian, F. (2022). How Do Mobile Social Apps Matter for College Students’ Satisfaction in Group-Based Learning? The Mediation of Collaborative Learning. Frontiers in Psychology, 13. https://doi.org/10.3389/fpsyg.2022.795660
