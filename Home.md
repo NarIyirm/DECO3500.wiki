@@ -66,7 +66,7 @@
 
 # Week 12 Trade Show & Limitation & Future Solution
 
-[Trade Show](Trade Show)
+[Trade Show](TS)
 
 [Limitation & Future Solution](LFS)
 
