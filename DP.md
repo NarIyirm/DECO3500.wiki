@@ -52,3 +52,5 @@ Limitations and challenges: In the early version, problems such as the inability
 
 Theory and improvement: By referring to social exchange theory and multicultural communication theory, we ensured that the application design can not only promote interaction between students, but also accommodate the needs of users from different cultural backgrounds.
 
+### 7.Ethical Hierarchy of Needs
+[Ethical Hierarchy of Needs](Ethical Considerations)
