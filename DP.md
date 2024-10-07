@@ -16,3 +16,39 @@ Cultural shock may lead to social isolation and affect students' university expe
 
 3.Multi-language support: Add a translation system to help users from different cultural backgrounds understand the details of the event and reduce communication barriers.
 
+## Design process
+### 1. Problem discovery and demand collection
+User research: Through questionnaires and interviews, we found that international students are eager to expand their social circles on campus, but they cannot find suitable social opportunities due to cultural differences and language barriers. We will focus on helping students overcome these obstacles and find common interests and activities.
+
+Scenario analysis: Observe students' social activities on campus to understand their current social methods and their needs for event organization.
+
+The questionnaires and interviews revealed students' social pain points: it is difficult to find friends with the same interests, they cannot participate in activities, and there are no easy tools to find activities.
+
+### 2. Prototype design and testing
+1) Initial concept: We used modao to design our prototype and planned the main functions, including: activity discovery, interest matching, real-time location display, profile, etc. The focus is on connecting users through interests and activities.
+
+2) User testing and feedback: Invite students to experience the prototype and collect feedback. Students expressed positive interest in real-time activity display and QRcode, but hope that the interface will be more intuitive and have more options to control privacy. In the initial test, users reported that the page for creating an event was lost and found that they could only log in but not log out.
+
+### 3. Testing Methods
+Our design process follows the framework of "Mobile Experience Design for Co-location Interaction". This framework mainly guides the mobile interaction design in the co-location scenario from four perspectives: social, technical, spatial and temporal.
+
+### 4. Iterative design and functional improvement
+Interface improvement: Based on feedback, we optimized the user interface to make it more friendly and intuitive, adding icons, labels and concise interaction processes. And fixed the problem of missing event creation page.
+
+Add diversified interaction methods: enrich the interaction methods, add voice, emoticons, etc. to adapt to the communication habits of different users.
+
+Privacy and notification: Improve user privacy settings, users can choose when to share location information and whether to display their own information; add notification function to remind users of unread messages and activities that are about to start or end.
+
+### 5. Technical implementation and testing
+Technical development:
+. . . . . . . . . . . . . . . . . . . . . . .
+
+User experience testing: Conduct multiple tests to ensure that the function works properly and meets user needs. During the test, users wanted to see online friend status, personalized activity recommendations, and unread message reminders when offline, so we optimized the functions accordingly.
+
+The final prototype design reflects the improvements after user testing feedback, including a more user-friendly interface, personalized activity recommendations, and rich interaction methods.
+
+### 6. Iteration and continuous improvement
+Limitations and challenges: In the early version, problems such as the inability to add activities, unread message reminders were not intuitive enough, and privacy settings were incomplete were pointed out in user testing and improved in subsequent iterations.
+
+Theory and improvement: By referring to social exchange theory and multicultural communication theory, we ensured that the application design can not only promote interaction between students, but also accommodate the needs of users from different cultural backgrounds.
+
