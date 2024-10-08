@@ -34,8 +34,6 @@
 
 [Interview](Interview)
 
-[Survey](Survey)
-
 # Week 8 -Stand-up & Draft Prototype
 
 [feedback](feedback)
