@@ -12,7 +12,7 @@ Cultural shock may lead to social isolation and affect students' university expe
 ### We designed a social software for UQ university students, aiming to:
 1.Participate in activities based on interests: Users can participate in various activities based on their interests and hobbies, and meet new friends through activities.
 
-2.Real-time location display of nearby activities: Using real-time location information, it shows the activities happening near the user, which is convenient for immediate participation.
+2.Users can use the map to navigate to the event, and can share QR codes to invite people nearby to participate in the event.
 
 3.Multi-language support: Add a translation system to help users from different cultural backgrounds understand the details of the event and reduce communication barriers.
 
