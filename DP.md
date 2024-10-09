@@ -42,7 +42,13 @@ Privacy and notification: Improve user privacy settings, users can choose when t
 
 ### 5. Technical implementation and testing
 Technical development:
-. . . . . . . . . . . . . . . . . . . . . . .
+In our project, we chose to use Nuxt.js as the core technical framework. Nuxt is a server-side rendering (SSR) framework based on Vue.js. It not only supports single-page applications (SPA), but also provides us with more powerful server-side rendering functions and the ability to build static sites.
+
+Implementation of core functions
+
+leafletAPI: used to implement the map guidance function to ensure that users can view the event location and navigate to the location.
+
+QR Code generation library: used to generate QR codes for activities, so that users can quickly join the event by scanning the QR code.
 
 User experience testing: Conduct multiple tests to ensure that the function works properly and meets user needs. During the test, users wanted to see online friend status, personalized activity recommendations, and unread message reminders when offline, so we optimized the functions accordingly.
 
