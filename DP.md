@@ -31,6 +31,7 @@ The questionnaires and interviews revealed students' social pain points: it is d
 
 ### 3. Testing Methods
 Our design process follows the framework of "Mobile Experience Design for Co-location Interaction". This framework mainly guides the mobile interaction design in the co-location scenario from four perspectives: social, technical, spatial and temporal.
+![Designing Mobile Experiences for Collocated Interaction](https://github.com/NarIyirm/DECO3500/blob/main/images/%E6%88%AA%E5%B1%8F2024-10-09%20%E4%B8%8B%E5%8D%883.11.39.png?raw=true)
 
 ### 4. Iterative design and functional improvement
 Interface improvement: Based on feedback, we optimized the user interface to make it more friendly and intuitive, adding icons, labels and concise interaction processes. And fixed the problem of missing event creation page.
