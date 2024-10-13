@@ -1,5 +1,6 @@
 # Design Process
 # Summary
+## [Conference poster & Promotional Material](1)
 ## Problem Space
 In a multicultural campus, international students often study alone. Due to differences in language, culture and background, these students may feel isolated and find it difficult to connect with others. Although the school tries its best to organize activities to promote communication, the effect is limited due to academic pressure and personality differences.
 
