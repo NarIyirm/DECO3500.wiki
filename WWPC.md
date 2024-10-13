@@ -1,1 +1,1 @@
-![weekly](https://github.com/NarIyirm/DECO3500/blob/main/images/weekly.png?raw=true)
+![weekly](https://github.com/NarIyirm/DECO3500/blob/main/Interview/structure.png)
