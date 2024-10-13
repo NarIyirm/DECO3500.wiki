@@ -17,6 +17,26 @@ Cultural shock may lead to social isolation and affect students' university expe
 
 3.Multi-language support: Add a translation system to help users from different cultural backgrounds understand the details of the event and reduce communication barriers.
 
+## Project Division
+### Johnny (Team Leader):
+Organize team meetings and coordinate project progress.
+Lead product concept discussions and design questionnaires.
+
+### Zijian (User Research and Design Assistance):
+Lead user interviews and observations to gain in-depth understanding of needs in a multicultural context.
+Assist the design team to ensure that the design meets user needs.
+
+### Liangkai (Design Leader):
+Responsible for overall design and prototype development.
+Work closely with Zijian to optimize the design based on user feedback.
+
+### Kaixiang (Development Leader):
+Responsible for technical development and ensure core functionality is achieved.
+Work with Haoxuan and Zijian to ensure consistency between design and development.
+
+### Haoxuan (Development Assistance):
+Assist with front-end and back-end development work, learn and improve technical capabilities.
+
 ## Design process
 ### 1. Problem discovery and demand collection
 User research: Through questionnaires and interviews, we found that international students are eager to expand their social circles on campus, but they cannot find suitable social opportunities due to cultural differences and language barriers. We will focus on helping students overcome these obstacles and find common interests and activities.
