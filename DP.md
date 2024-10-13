@@ -21,9 +21,7 @@ Cultural shock may lead to social isolation and affect students' university expe
 ### 1. Problem discovery and demand collection
 User research: Through questionnaires and interviews, we found that international students are eager to expand their social circles on campus, but they cannot find suitable social opportunities due to cultural differences and language barriers. We will focus on helping students overcome these obstacles and find common interests and activities.
 
-Scenario analysis: Observe students' social activities on campus to understand their current social methods and their needs for event organization.
-
-The questionnaires and interviews revealed students' social pain points: it is difficult to find friends with the same interests, they cannot participate in activities, and there are no easy tools to find activities.
+Scenario analysis: Observe students' social activities on campus to understand their current social methods and their needs for event organization. Find that it is difficult to find friends with the same interests, they cannot participate in activities, and there are no easy tools to find activities.
 
 ### 2. Prototype design and testing
 1) Initial concept: We used modao to design our prototype and planned the main functions, including: activity discovery, interest matching, real-time location display, profile, etc. The focus is on connecting users through interests and activities.
