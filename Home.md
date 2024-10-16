@@ -48,11 +48,7 @@
 
 [High-Fidelity Prototype](HFP)
 
-# Week 11 Evaluation & Final Prototype
-
-[Evaluation](Evaluation)
-
-[Refinement & Updated Requirements](Refinement3)
+# Week 11 Final Prototype
 
 [Final Prototype](FP)
 
