@@ -1,1 +1,1 @@
-[https://github.com/NarIyirm/DECO3500/blob/main/IsoulU-prototype.zip](https://github.com/NarIyirm/DECO3500/blob/main/IsoulU-prototype.zip)
+https://modao.cc/proto/cUEY9iu5sjfass8WCt6KO/sharing?view_mode=read_only #sim-分享
