@@ -1,3 +1,6 @@
+
+[usertest.docx](https://github.com/user-attachments/files/17454823/usertest.docx)
+
 # User testing no.3 process
 # Week11
 Our high-fidelity prototype and code-based core function prototype page were completed this week. We will conduct the final user test to collect opinions for the final iteration. We found some students in DECO3500 studio to test. Because they fit our target user profile. At the same time, they can also give constructive opinions. We asked three users to try the high-fidelity prototype and code prototype by themselves. Then we showed them our function of scanning the code to join the group check-in. We got the following respectively. First, our high-fidelity prototype does not support the reporting function. If someone maliciously initiates an inappropriate multi-person activity, it may cause serious unethical or even criminal situations. Secondly, in this version of the high-fidelity prototype, users do not have a sufficiently detailed personal information page for strangers to understand each other's first impressions.
