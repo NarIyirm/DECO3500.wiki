@@ -30,7 +30,7 @@
 
 [Research papers](RP)
 
-[Observation](Observation Iteration 1.0)
+[Observation Iteration 1.0](Observation)
 
 # Week 8 -Stand-up & Draft Prototype
 
