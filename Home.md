@@ -31,6 +31,7 @@
 [Research papers](RP)
 
 [Interview](Interview)
+[Observation](Observation)
 
 # Week 8 -Stand-up & Draft Prototype
 
