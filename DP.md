@@ -53,8 +53,10 @@ Our design process follows the framework of "Mobile Experience Design for Co-loc
 ![Designing Mobile Experiences for Collocated Interaction](https://github.com/NarIyirm/DECO3500/blob/main/Interview/structure.png)
 
 ### 4. User testing
+
+## User testing one
 [interview.pdf](https://github.com/user-attachments/files/17454777/interview.pdf)
-# Observation 
+### Observation 
 #### Introduction 
 Because our prototype focuses on social and mobile concepts while helping UQ students with different cultural backgrounds more convenient and human social and looking for multi person activities. We first used the observation method to observe UQ students in different places. We observe that we are in Student One Elizabeth St, DECO3500 Studio and UQ Sport Fitness Center. The reason for choosing these places to observe is because these places are well in line with the social and mobile concepts that need attention in our prototype. We observed how potential users performed multi -person activities and socialized offline. In the real environment, you can more accurately understand the natural behavior of users and discover potential problems. During the observation process, it is possible to find a problem or pain point that users themselves have not realized. 
 #### Process 
@@ -70,6 +72,21 @@ We make sure we meet the following moral norms throughout the observation proces
 ⚫ Behavior under actual environment: Observe how users use social software in a real environment. 
 ⚫ Data collection: Mainly obtain non -alternative qualitative data, such as behavioral mode, action, facial expressions, etc. 
 ⚫ Maintain objective neutrality: Try to keep the entire observation operation objective and neutral, and do not get the desired results in various ways.
+
+## User testing two
+
+[interview.pdf](https://github.com/user-attachments/files/17454792/interview.pdf)
+
+https://github.com/user-attachments/assets/400aff9b-854d-4584-a5c8-cdf17a671ff1
+
+https://github.com/user-attachments/assets/297f4943-0e6e-46bc-8661-d5e7d2d706b8
+
+https://github.com/user-attachments/assets/3555451b-1f98-4271-af13-cadc3acddc9b
+
+https://github.com/user-attachments/assets/dc8380cd-ee7c-4b54-ac71-98764484bd2b
+
+https://github.com/user-attachments/assets/0611784d-0f65-41d3-8e7a-6e2dcc987dc3
+
 
 ### 5. Iterative design and functional improvement
 Interface improvement: Based on feedback, we optimized the user interface to make it more friendly and intuitive, adding icons, labels and concise interaction processes. And fixed the problem of missing event creation page.
