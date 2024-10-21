@@ -40,7 +40,7 @@
 
 [Draft Prototype](DP2)
 
-[Interview](Interview Iteration 2.0)
+[Interview Iteration 2.0](Interview)
 
 # Week 10 -Stand-up & High-Fidelity Prototype
 
