@@ -11,9 +11,9 @@
 ### discover potential problems. During the observation process, it is possible to find a problem 
 ### or pain point that users themselves have not realized. 
 # Process 
-## We conducted observations in student apartments, UQ classrooms, and UQ Sport Fitness 
-## Center. These three places can cover students' different life situations including study, life, 
-## sports, etc., and also ensure the diversity of observation samples. 
+### We conducted observations in student apartments, UQ classrooms, and UQ Sport Fitness 
+### Center. These three places can cover students' different life situations including study, life, 
+### sports, etc., and also ensure the diversity of observation samples. 
 ### ⚫ In the common room of the student dormitory, students usually go together, usually to 
 ### the game room or study room. Through observation, they usually use various chat 
 ### software and face-to-face communication to participate in activities. In the special 
@@ -32,18 +32,18 @@
 ### offline activities. Students who booked the venue themselves communicated through 
 ### the social software used by friends. 
 # Result 
-### ## We found that for group activities, people usually use chat groups and announcement QR 
-### ## codes to let users actively participate in activities and communicate offline. However, we 
-### ## found that these multi-person activities usually require users to actively participate. Although 
-### ## the school provides many O-Week activities and announcements to help you find friends and 
-### ## clubs, there are still some people who miss or are unwilling to actively participate in these 
-### ## activities, making it difficult to participate in multi-person activities. Taking the DECO3500 
-### ## team formation method as an example, users or tutors can post activities in our social 
-### ## prototype software to find suitable teammates before the class team formation begins. Of 
-### ## course, if you already have friends to form a team, you can also use your existing social 
-### ## software to communicate with friends, so at least in DECO3500 you are not our target user. 
-### ## However, you are likely to need this software in other courses, sports, travel, and making 
-### ## friends. 
+### We found that for group activities, people usually use chat groups and announcement QR 
+### codes to let users actively participate in activities and communicate offline. However, we 
+### found that these multi-person activities usually require users to actively participate. Although 
+### the school provides many O-Week activities and announcements to help you find friends and 
+### clubs, there are still some people who miss or are unwilling to actively participate in these 
+### activities, making it difficult to participate in multi-person activities. Taking the DECO3500 
+### team formation method as an example, users or tutors can post activities in our social 
+### prototype software to find suitable teammates before the class team formation begins. Of 
+### course, if you already have friends to form a team, you can also use your existing social 
+### software to communicate with friends, so at least in DECO3500 you are not our target user. 
+### However, you are likely to need this software in other courses, sports, travel, and making 
+### friends. 
 # Ethical 
 ### We make sure we meet the following moral norms throughout the observation process. 
 ### ⚫ No interference collection data: Only observe students' behavior and reactions, and 
