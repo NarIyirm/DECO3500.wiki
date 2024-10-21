@@ -30,7 +30,7 @@
 
 [Research papers](RP)
 
-[Observation](Observation)
+[Observation](Observation Iteration 1.0)
 
 # Week 8 -Stand-up & Draft Prototype
 
@@ -40,7 +40,7 @@
 
 [Draft Prototype](DP2)
 
-[Interview](Interview)
+[Interview](Interview Iteration 2.0)
 
 # Week 10 -Stand-up & High-Fidelity Prototype
 
