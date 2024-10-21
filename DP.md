@@ -52,14 +52,16 @@ Scenario analysis: Observe students' social activities on campus to understand t
 Our design process follows the framework of "Mobile Experience Design for Co-location Interaction". This framework mainly guides the mobile interaction design in the co-location scenario from four perspectives: social, technical, spatial and temporal.
 ![Designing Mobile Experiences for Collocated Interaction](https://github.com/NarIyirm/DECO3500/blob/main/Interview/structure.png)
 
-### 4. Iterative design and functional improvement
+### 4. User testing
+
+### 5. Iterative design and functional improvement
 Interface improvement: Based on feedback, we optimized the user interface to make it more friendly and intuitive, adding icons, labels and concise interaction processes. And fixed the problem of missing event creation page.
 
 Add diversified interaction methods: enrich the interaction methods, add voice, emoticons, etc. to adapt to the communication habits of different users.
 
 Privacy and notification: Improve user privacy settings, users can choose when to share location information and whether to display their own information; add notification function to remind users of unread messages and activities that are about to start or end.
 
-### 5. Technical implementation and testing
+### 6. Technical implementation and testing
 Technical development:
 In our project, we chose to use Nuxt.js as the core technical framework. Nuxt is a server-side rendering (SSR) framework based on Vue.js. It not only supports single-page applications (SPA), but also provides us with more powerful server-side rendering functions and the ability to build static sites.
 
@@ -73,10 +75,10 @@ User experience testing: Conduct multiple tests to ensure that the function work
 
 The final prototype design reflects the improvements after user testing feedback, including a more user-friendly interface, personalized activity recommendations, and rich interaction methods.
 
-### 6. Iteration and continuous improvement
+### 7. Iteration and continuous improvement
 Limitations and challenges: In the early version, problems such as the inability to add activities, unread message reminders were not intuitive enough, and privacy settings were incomplete were pointed out in user testing and improved in subsequent iterations.
 
 Theory and improvement: By referring to social exchange theory and multicultural communication theory, we ensured that the application design can not only promote interaction between students, but also accommodate the needs of users from different cultural backgrounds.
 
-### 7.Ethical Hierarchy of Needs
+### 8.Ethical Hierarchy of Needs
 [Ethical Hierarchy of Needs](EC)
